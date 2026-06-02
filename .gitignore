@@ -1,0 +1,39 @@
+# Virtual environments
+.venv/
+venv/
+backend/venv/
+
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+backend/.env
+
+# Build output
+frontend/dist/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# ChromaDB local data
+backend/chroma_db/
+
+# Uploads
+backend/uploads/
+
+# Video files
+*.mp4
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Gemini
+.gemini/
